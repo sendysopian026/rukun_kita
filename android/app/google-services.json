@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "629451639981",
+    "project_id": "rukun-kita-app",
+    "storage_bucket": "rukun-kita-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:629451639981:android:eb2ccc3014892a73d8ca24",
+        "android_client_info": {
+          "package_name": "id.rukunkita.rukun_kita"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDuY7u66E4l0yJ4BE3yFxkZczGgHfTypSI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
