@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "id.rukunkita.rukun_kita.app-mergeDebugResources-47:/values-ldltr-v21/values-ldltr-v21.xml",
+            "map": [
+                {
+                    "source": "/Users/sendysopian/.gradle/caches/9.3.1/transforms/bf96d6082ea7e2411de5ab9788a9b62d/transformed/appcompat-1.1.0/res/values-ldltr-v21/values-ldltr-v21.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "112",
+                        "endOffsets": "163"
+                    }
+                }
+            ]
+        }
+    ]
+}

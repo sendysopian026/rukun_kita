@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gcm_defaultSenderId" translatable="false">629451639981</string>
+    <string name="google_api_key" translatable="false">AIzaSyDuY7u66E4l0yJ4BE3yFxkZczGgHfTypSI</string>
+    <string name="google_app_id" translatable="false">1:629451639981:android:eb2ccc3014892a73d8ca24</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyDuY7u66E4l0yJ4BE3yFxkZczGgHfTypSI</string>
+    <string name="google_storage_bucket" translatable="false">rukun-kita-app.firebasestorage.app</string>
+    <string name="project_id" translatable="false">rukun-kita-app</string>
+</resources>

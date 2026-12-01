@@ -1,0 +1,31 @@
+<variant
+    name="release"
+    package="com.github.dart_lang.jni"
+    minSdkVersion="21"
+    targetSdkVersion="35"
+    mergedManifest="/Users/sendysopian/Projects/rukun_kita/build/jni/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml"
+    manifestMergeReport="/Users/sendysopian/Projects/rukun_kita/build/jni/outputs/logs/manifest-merger-release-report.txt"
+    proguardFiles="/Users/sendysopian/Projects/rukun_kita/build/jni/intermediates/default_proguard_files/global/proguard-android-optimize.txt-9.1.0"
+    consumerProguardFiles="consumer-rules.pro"
+    partialResultsDir="/Users/sendysopian/Projects/rukun_kita/build/jni/intermediates/lint_vital_partial_results/release/lintVitalAnalyzeRelease/out">
+  <buildFeatures/>
+  <sourceProviders>
+    <sourceProvider
+        manifests="src/main/AndroidManifest.xml"
+        javaDirectories="src/main/java:/Users/sendysopian/.pub-cache/hosted/pub.dev/jni-1.2.1/java/src/main/java:src/release/java:src/main/kotlin:src/release/kotlin"
+        resDirectories="src/main/res:src/release/res"
+        assetsDirectories="src/main/assets:src/release/assets"
+        keepRulesDirectories="src/main/keepRules:src/release/keepRules"/>
+  </sourceProviders>
+  <testSourceProviders>
+  </testSourceProviders>
+  <testFixturesSourceProviders>
+  </testFixturesSourceProviders>
+  <artifact
+      classOutputs="/Users/sendysopian/Projects/rukun_kita/build/jni/intermediates/javac/release/compileReleaseJavaWithJavac/classes:/Users/sendysopian/Projects/rukun_kita/build/jni/tmp/kotlin-classes/release:/Users/sendysopian/Projects/rukun_kita/build/jni/intermediates/compile_r_class_jar/release/generateReleaseRFile/R.jar"
+      type="MAIN"
+      applicationId="com.github.dart_lang.jni"
+      generatedSourceFolders="/Users/sendysopian/Projects/rukun_kita/build/jni/generated/ap_generated_sources/release/out"
+      desugaredMethodsFiles="/Users/sendysopian/.gradle/caches/9.3.1/transforms/3ae2dea88ca44093025e35fe598a7f53/transformed/D8BackportedDesugaredMethods.txt">
+  </artifact>
+</variant>

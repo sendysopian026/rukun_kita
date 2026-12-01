@@ -1,0 +1,30 @@
+<variant
+    name="release"
+    package="io.flutter.plugins.firebase.firestore"
+    minSdkVersion="24"
+    targetSdkVersion="34"
+    mergedManifest="/Users/sendysopian/Projects/rukun_kita/build/cloud_firestore/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml"
+    manifestMergeReport="/Users/sendysopian/Projects/rukun_kita/build/cloud_firestore/outputs/logs/manifest-merger-release-report.txt"
+    proguardFiles="/Users/sendysopian/Projects/rukun_kita/build/cloud_firestore/intermediates/default_proguard_files/global/proguard-android-optimize.txt-9.1.0"
+    partialResultsDir="/Users/sendysopian/Projects/rukun_kita/build/cloud_firestore/intermediates/lint_vital_partial_results/release/lintVitalAnalyzeRelease/out">
+  <buildFeatures/>
+  <sourceProviders>
+    <sourceProvider
+        manifests="src/main/AndroidManifest.xml"
+        javaDirectories="src/main/java:src/release/java:src/main/kotlin:src/release/kotlin"
+        resDirectories="src/main/res:src/release/res"
+        assetsDirectories="src/main/assets:src/release/assets"
+        keepRulesDirectories="src/main/keepRules:src/release/keepRules"/>
+  </sourceProviders>
+  <testSourceProviders>
+  </testSourceProviders>
+  <testFixturesSourceProviders>
+  </testFixturesSourceProviders>
+  <artifact
+      classOutputs="/Users/sendysopian/Projects/rukun_kita/build/cloud_firestore/intermediates/javac/release/compileReleaseJavaWithJavac/classes:/Users/sendysopian/Projects/rukun_kita/build/cloud_firestore/tmp/kotlin-classes/release:/Users/sendysopian/Projects/rukun_kita/build/cloud_firestore/intermediates/compile_r_class_jar/release/generateReleaseRFile/R.jar"
+      type="MAIN"
+      applicationId="io.flutter.plugins.firebase.firestore"
+      generatedSourceFolders="/Users/sendysopian/Projects/rukun_kita/build/cloud_firestore/generated/ap_generated_sources/release/out:/Users/sendysopian/Projects/rukun_kita/build/cloud_firestore/generated/source/buildConfig/release"
+      desugaredMethodsFiles="/Users/sendysopian/.gradle/caches/9.3.1/transforms/f189983a9a488623f0c6814c3f445624/transformed/D8BackportedDesugaredMethods.txt">
+  </artifact>
+</variant>

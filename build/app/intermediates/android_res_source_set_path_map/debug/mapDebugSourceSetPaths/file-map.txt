@@ -1,0 +1,8 @@
+id.rukunkita.rukun_kita.app-debug-0 /Users/sendysopian/Projects/rukun_kita/android/app/src/debug/res
+id.rukunkita.rukun_kita.app-main-1 /Users/sendysopian/Projects/rukun_kita/android/app/src/main/res
+id.rukunkita.rukun_kita.app-pngs-2 /Users/sendysopian/Projects/rukun_kita/build/app/generated/res/pngs/debug
+id.rukunkita.rukun_kita.app-res-3 /Users/sendysopian/Projects/rukun_kita/build/app/generated/res/processDebugGoogleServices
+id.rukunkita.rukun_kita.app-updated_navigation_xml-4 /Users/sendysopian/Projects/rukun_kita/build/app/generated/updated_navigation_xml/debug
+id.rukunkita.rukun_kita.app-packageDebugResources-5 /Users/sendysopian/Projects/rukun_kita/build/app/intermediates/incremental/debug/packageDebugResources/merged.dir
+id.rukunkita.rukun_kita.app-packageDebugResources-6 /Users/sendysopian/Projects/rukun_kita/build/app/intermediates/incremental/debug/packageDebugResources/stripped.dir
+id.rukunkita.rukun_kita.app-debug-7 /Users/sendysopian/Projects/rukun_kita/build/app/intermediates/merged_res/debug/mergeDebugResources

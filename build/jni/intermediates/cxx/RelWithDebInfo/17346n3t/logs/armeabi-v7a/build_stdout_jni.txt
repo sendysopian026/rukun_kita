@@ -1,0 +1,5 @@
+ninja: Entering directory `/Users/sendysopian/.pub-cache/hosted/pub.dev/jni-1.2.1/android/.cxx/RelWithDebInfo/17346n3t/armeabi-v7a'
+[1/4] Building C object CMakeFiles/jni.dir/include/dart_api_dl.c.o
+[2/4] Building C object CMakeFiles/jni.dir/dartjni.c.o
+[3/4] Building C object CMakeFiles/jni.dir/third_party/global_jni_env.c.o
+[4/4] Linking C shared library /Users/sendysopian/Projects/rukun_kita/build/jni/intermediates/cxx/RelWithDebInfo/17346n3t/obj/armeabi-v7a/libdartjni.so

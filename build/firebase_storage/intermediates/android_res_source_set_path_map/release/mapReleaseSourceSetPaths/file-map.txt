@@ -1,0 +1,8 @@
+io.flutter.plugins.firebase.storage.firebase_storage-main-0 /Users/sendysopian/.pub-cache/hosted/pub.dev/firebase_storage-14.1.0/android/src/main/res
+io.flutter.plugins.firebase.storage.firebase_storage-release-1 /Users/sendysopian/.pub-cache/hosted/pub.dev/firebase_storage-14.1.0/android/src/release/res
+io.flutter.plugins.firebase.storage.firebase_storage-pngs-2 /Users/sendysopian/Projects/rukun_kita/build/firebase_storage/generated/res/pngs/release
+io.flutter.plugins.firebase.storage.firebase_storage-updated_navigation_xml-3 /Users/sendysopian/Projects/rukun_kita/build/firebase_storage/generated/updated_navigation_xml/release
+io.flutter.plugins.firebase.storage.firebase_storage-mergeReleaseResources-4 /Users/sendysopian/Projects/rukun_kita/build/firebase_storage/intermediates/incremental/release/mergeReleaseResources/merged.dir
+io.flutter.plugins.firebase.storage.firebase_storage-mergeReleaseResources-5 /Users/sendysopian/Projects/rukun_kita/build/firebase_storage/intermediates/incremental/release/mergeReleaseResources/stripped.dir
+io.flutter.plugins.firebase.storage.firebase_storage-release-6 /Users/sendysopian/Projects/rukun_kita/build/firebase_storage/intermediates/merged_res/release/mergeReleaseResources
+io.flutter.plugins.firebase.storage.firebase_storage-release-7 /Users/sendysopian/Projects/rukun_kita/build/firebase_storage/intermediates/packaged_res/release/packageReleaseResources

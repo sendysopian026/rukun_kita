@@ -1,0 +1,477 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="id.rukunkita.rukun_kita"
+4    android:versionCode="1"
+5    android:versionName="1.0.0" >
+6
+7    <uses-sdk
+7-->INJECTED
+8        android:minSdkVersion="24"
+8-->INJECTED
+9        android:targetSdkVersion="36" />
+9-->INJECTED
+10    <!--
+11         Required to query activities that can process text, see:
+12         https://developer.android.com/training/package-visibility and
+13         https://developer.android.com/reference/android/content/Intent#ACTION_PROCESS_TEXT.
+14
+15         In particular, this is used by the Flutter engine in io.flutter.plugin.text.ProcessTextPlugin.
+16    -->
+17    <queries>
+17-->/Users/sendysopian/Projects/rukun_kita/android/app/src/main/AndroidManifest.xml:39:5-44:15
+18        <intent>
+18-->/Users/sendysopian/Projects/rukun_kita/android/app/src/main/AndroidManifest.xml:40:9-43:18
+19            <action android:name="android.intent.action.PROCESS_TEXT" />
+19-->/Users/sendysopian/Projects/rukun_kita/android/app/src/main/AndroidManifest.xml:41:13-72
+19-->/Users/sendysopian/Projects/rukun_kita/android/app/src/main/AndroidManifest.xml:41:21-70
+20
+21            <data android:mimeType="text/plain" />
+21-->/Users/sendysopian/Projects/rukun_kita/android/app/src/main/AndroidManifest.xml:42:13-50
+21-->/Users/sendysopian/Projects/rukun_kita/android/app/src/main/AndroidManifest.xml:42:19-48
+22        </intent>
+23    </queries>
+24
+25    <uses-permission android:name="android.permission.INTERNET" />
+25-->[com.google.firebase:firebase-auth:25.0.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/87912a6404cee33c5ccded2498b9061c/transformed/firebase-auth-25.0.0/AndroidManifest.xml:22:5-67
+25-->[com.google.firebase:firebase-auth:25.0.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/87912a6404cee33c5ccded2498b9061c/transformed/firebase-auth-25.0.0/AndroidManifest.xml:22:22-64
+26    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+26-->[com.google.firebase:firebase-auth:25.0.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/87912a6404cee33c5ccded2498b9061c/transformed/firebase-auth-25.0.0/AndroidManifest.xml:23:5-79
+26-->[com.google.firebase:firebase-auth:25.0.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/87912a6404cee33c5ccded2498b9061c/transformed/firebase-auth-25.0.0/AndroidManifest.xml:23:22-76
+27    <uses-permission android:name="com.google.android.providers.gsf.permission.READ_GSERVICES" />
+27-->[com.google.android.recaptcha:recaptcha:18.6.1] /Users/sendysopian/.gradle/caches/9.3.1/transforms/b27e0ab6bcb910bcf49493a1008e8d7a/transformed/recaptcha-18.6.1/AndroidManifest.xml:9:5-98
+27-->[com.google.android.recaptcha:recaptcha:18.6.1] /Users/sendysopian/.gradle/caches/9.3.1/transforms/b27e0ab6bcb910bcf49493a1008e8d7a/transformed/recaptcha-18.6.1/AndroidManifest.xml:9:22-95
+28
+29    <permission
+29-->[androidx.core:core:1.18.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/dae14b960bcd6b08979bd34c5262c6cb/transformed/core-1.18.0/AndroidManifest.xml:22:5-24:47
+30        android:name="id.rukunkita.rukun_kita.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+30-->[androidx.core:core:1.18.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/dae14b960bcd6b08979bd34c5262c6cb/transformed/core-1.18.0/AndroidManifest.xml:23:9-81
+31        android:protectionLevel="signature" />
+31-->[androidx.core:core:1.18.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/dae14b960bcd6b08979bd34c5262c6cb/transformed/core-1.18.0/AndroidManifest.xml:24:9-44
+32
+33    <uses-permission android:name="id.rukunkita.rukun_kita.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+33-->[androidx.core:core:1.18.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/dae14b960bcd6b08979bd34c5262c6cb/transformed/core-1.18.0/AndroidManifest.xml:26:5-97
+33-->[androidx.core:core:1.18.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/dae14b960bcd6b08979bd34c5262c6cb/transformed/core-1.18.0/AndroidManifest.xml:26:22-94
+34
+35    <application
+35-->INJECTED
+36        android:name="android.app.Application"
+36-->INJECTED
+37        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+37-->[androidx.core:core:1.18.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/dae14b960bcd6b08979bd34c5262c6cb/transformed/core-1.18.0/AndroidManifest.xml:28:18-86
+38        android:extractNativeLibs="false"
+38-->INJECTED
+39        android:icon="@mipmap/ic_launcher"
+39-->/Users/sendysopian/Projects/rukun_kita/android/app/src/main/AndroidManifest.xml:5:9-43
+40        android:label="rukun_kita" >
+40-->/Users/sendysopian/Projects/rukun_kita/android/app/src/main/AndroidManifest.xml:3:9-35
+41        <activity
+41-->/Users/sendysopian/Projects/rukun_kita/android/app/src/main/AndroidManifest.xml:6:9-27:20
+42            android:name="id.rukunkita.rukun_kita.MainActivity"
+42-->/Users/sendysopian/Projects/rukun_kita/android/app/src/main/AndroidManifest.xml:7:13-41
+43            android:configChanges="orientation|keyboardHidden|keyboard|screenSize|smallestScreenSize|locale|layoutDirection|fontScale|screenLayout|density|uiMode"
+43-->/Users/sendysopian/Projects/rukun_kita/android/app/src/main/AndroidManifest.xml:12:13-163
+44            android:exported="true"
+44-->/Users/sendysopian/Projects/rukun_kita/android/app/src/main/AndroidManifest.xml:8:13-36
+45            android:hardwareAccelerated="true"
+45-->/Users/sendysopian/Projects/rukun_kita/android/app/src/main/AndroidManifest.xml:13:13-47
+46            android:launchMode="singleTop"
+46-->/Users/sendysopian/Projects/rukun_kita/android/app/src/main/AndroidManifest.xml:9:13-43
+47            android:taskAffinity=""
+47-->/Users/sendysopian/Projects/rukun_kita/android/app/src/main/AndroidManifest.xml:10:13-36
+48            android:theme="@style/LaunchTheme"
+48-->/Users/sendysopian/Projects/rukun_kita/android/app/src/main/AndroidManifest.xml:11:13-47
+49            android:windowSoftInputMode="adjustResize" >
+49-->/Users/sendysopian/Projects/rukun_kita/android/app/src/main/AndroidManifest.xml:14:13-55
+50
+51            <!--
+52                 Specifies an Android theme to apply to this Activity as soon as
+53                 the Android process has started. This theme is visible to the user
+54                 while the Flutter UI initializes. After that, this theme continues
+55                 to determine the Window background behind the Flutter UI.
+56            -->
+57            <meta-data
+57-->/Users/sendysopian/Projects/rukun_kita/android/app/src/main/AndroidManifest.xml:19:13-22:17
+58                android:name="io.flutter.embedding.android.NormalTheme"
+58-->/Users/sendysopian/Projects/rukun_kita/android/app/src/main/AndroidManifest.xml:20:15-70
+59                android:resource="@style/NormalTheme" />
+59-->/Users/sendysopian/Projects/rukun_kita/android/app/src/main/AndroidManifest.xml:21:15-52
+60
+61            <intent-filter>
+61-->/Users/sendysopian/Projects/rukun_kita/android/app/src/main/AndroidManifest.xml:23:13-26:29
+62                <action android:name="android.intent.action.MAIN" />
+62-->/Users/sendysopian/Projects/rukun_kita/android/app/src/main/AndroidManifest.xml:24:17-68
+62-->/Users/sendysopian/Projects/rukun_kita/android/app/src/main/AndroidManifest.xml:24:25-66
+63
+64                <category android:name="android.intent.category.LAUNCHER" />
+64-->/Users/sendysopian/Projects/rukun_kita/android/app/src/main/AndroidManifest.xml:25:17-76
+64-->/Users/sendysopian/Projects/rukun_kita/android/app/src/main/AndroidManifest.xml:25:27-74
+65            </intent-filter>
+66        </activity>
+67        <!--
+68             Don't delete the meta-data below.
+69             This is used by the Flutter tool to generate GeneratedPluginRegistrant.java
+70        -->
+71        <meta-data
+71-->/Users/sendysopian/Projects/rukun_kita/android/app/src/main/AndroidManifest.xml:30:9-32:33
+72            android:name="flutterEmbedding"
+72-->/Users/sendysopian/Projects/rukun_kita/android/app/src/main/AndroidManifest.xml:31:13-44
+73            android:value="2" />
+73-->/Users/sendysopian/Projects/rukun_kita/android/app/src/main/AndroidManifest.xml:32:13-30
+74
+75        <service
+75-->[:cloud_firestore] /Users/sendysopian/Projects/rukun_kita/build/cloud_firestore/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:8:9-12:19
+76            android:name="com.google.firebase.components.ComponentDiscoveryService"
+76-->[:cloud_firestore] /Users/sendysopian/Projects/rukun_kita/build/cloud_firestore/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:8:18-89
+77            android:directBootAware="true"
+77-->[com.google.firebase:firebase-common:23.0.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/6bc60566c5ddf8f2fcc9a07aff0c2f3a/transformed/firebase-common-23.0.0/AndroidManifest.xml:32:13-43
+78            android:exported="false" >
+78-->[com.google.firebase:firebase-auth:25.0.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/87912a6404cee33c5ccded2498b9061c/transformed/firebase-auth-25.0.0/AndroidManifest.xml:65:13-37
+79            <meta-data
+79-->[:cloud_firestore] /Users/sendysopian/Projects/rukun_kita/build/cloud_firestore/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:9:13-11:85
+80                android:name="com.google.firebase.components:io.flutter.plugins.firebase.firestore.FlutterFirebaseFirestoreRegistrar"
+80-->[:cloud_firestore] /Users/sendysopian/Projects/rukun_kita/build/cloud_firestore/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:10:17-134
+81                android:value="com.google.firebase.components.ComponentRegistrar" />
+81-->[:cloud_firestore] /Users/sendysopian/Projects/rukun_kita/build/cloud_firestore/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:11:17-82
+82            <meta-data
+82-->[:firebase_auth] /Users/sendysopian/Projects/rukun_kita/build/firebase_auth/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:9:13-11:85
+83                android:name="com.google.firebase.components:io.flutter.plugins.firebase.auth.FlutterFirebaseAuthRegistrar"
+83-->[:firebase_auth] /Users/sendysopian/Projects/rukun_kita/build/firebase_auth/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:10:17-124
+84                android:value="com.google.firebase.components.ComponentRegistrar" />
+84-->[:firebase_auth] /Users/sendysopian/Projects/rukun_kita/build/firebase_auth/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:11:17-82
+85            <meta-data
+85-->[:firebase_storage] /Users/sendysopian/Projects/rukun_kita/build/firebase_storage/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:9:13-11:85
+86                android:name="com.google.firebase.components:io.flutter.plugins.firebase.storage.FlutterFirebaseAppRegistrar"
+86-->[:firebase_storage] /Users/sendysopian/Projects/rukun_kita/build/firebase_storage/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:10:17-126
+87                android:value="com.google.firebase.components.ComponentRegistrar" />
+87-->[:firebase_storage] /Users/sendysopian/Projects/rukun_kita/build/firebase_storage/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:11:17-82
+88            <meta-data
+88-->[:firebase_core] /Users/sendysopian/Projects/rukun_kita/build/firebase_core/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:9:13-11:85
+89                android:name="com.google.firebase.components:io.flutter.plugins.firebase.core.FlutterFirebaseCoreRegistrar"
+89-->[:firebase_core] /Users/sendysopian/Projects/rukun_kita/build/firebase_core/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:10:17-124
+90                android:value="com.google.firebase.components.ComponentRegistrar" />
+90-->[:firebase_core] /Users/sendysopian/Projects/rukun_kita/build/firebase_core/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:11:17-82
+91            <meta-data
+91-->[com.google.firebase:firebase-auth:25.0.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/87912a6404cee33c5ccded2498b9061c/transformed/firebase-auth-25.0.0/AndroidManifest.xml:66:13-68:85
+92                android:name="com.google.firebase.components:com.google.firebase.auth.FirebaseAuthRegistrar"
+92-->[com.google.firebase:firebase-auth:25.0.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/87912a6404cee33c5ccded2498b9061c/transformed/firebase-auth-25.0.0/AndroidManifest.xml:67:17-109
+93                android:value="com.google.firebase.components.ComponentRegistrar" />
+93-->[com.google.firebase:firebase-auth:25.0.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/87912a6404cee33c5ccded2498b9061c/transformed/firebase-auth-25.0.0/AndroidManifest.xml:68:17-82
+94            <meta-data
+94-->[com.google.firebase:firebase-firestore:27.2.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/57a4d43b693c694818c0c2580332d1f0/transformed/firebase-firestore-27.2.0/AndroidManifest.xml:17:13-19:85
+95                android:name="com.google.firebase.components:com.google.firebase.firestore.FirebaseFirestoreKtxRegistrar"
+95-->[com.google.firebase:firebase-firestore:27.2.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/57a4d43b693c694818c0c2580332d1f0/transformed/firebase-firestore-27.2.0/AndroidManifest.xml:18:17-122
+96                android:value="com.google.firebase.components.ComponentRegistrar" />
+96-->[com.google.firebase:firebase-firestore:27.2.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/57a4d43b693c694818c0c2580332d1f0/transformed/firebase-firestore-27.2.0/AndroidManifest.xml:19:17-82
+97            <meta-data
+97-->[com.google.firebase:firebase-firestore:27.2.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/57a4d43b693c694818c0c2580332d1f0/transformed/firebase-firestore-27.2.0/AndroidManifest.xml:20:13-22:85
+98                android:name="com.google.firebase.components:com.google.firebase.firestore.FirestoreRegistrar"
+98-->[com.google.firebase:firebase-firestore:27.2.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/57a4d43b693c694818c0c2580332d1f0/transformed/firebase-firestore-27.2.0/AndroidManifest.xml:21:17-111
+99                android:value="com.google.firebase.components.ComponentRegistrar" />
+99-->[com.google.firebase:firebase-firestore:27.2.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/57a4d43b693c694818c0c2580332d1f0/transformed/firebase-firestore-27.2.0/AndroidManifest.xml:22:17-82
+100            <meta-data
+100-->[com.google.firebase:firebase-storage:23.0.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/3e70ad35f576b45ffea6067326d8f858/transformed/firebase-storage-23.0.0/AndroidManifest.xml:30:13-32:85
+101                android:name="com.google.firebase.components:com.google.firebase.storage.FirebaseStorageKtxRegistrar"
+101-->[com.google.firebase:firebase-storage:23.0.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/3e70ad35f576b45ffea6067326d8f858/transformed/firebase-storage-23.0.0/AndroidManifest.xml:31:17-118
+102                android:value="com.google.firebase.components.ComponentRegistrar" />
+102-->[com.google.firebase:firebase-storage:23.0.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/3e70ad35f576b45ffea6067326d8f858/transformed/firebase-storage-23.0.0/AndroidManifest.xml:32:17-82
+103            <meta-data
+103-->[com.google.firebase:firebase-storage:23.0.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/3e70ad35f576b45ffea6067326d8f858/transformed/firebase-storage-23.0.0/AndroidManifest.xml:33:13-35:85
+104                android:name="com.google.firebase.components:com.google.firebase.storage.StorageRegistrar"
+104-->[com.google.firebase:firebase-storage:23.0.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/3e70ad35f576b45ffea6067326d8f858/transformed/firebase-storage-23.0.0/AndroidManifest.xml:34:17-107
+105                android:value="com.google.firebase.components.ComponentRegistrar" />
+105-->[com.google.firebase:firebase-storage:23.0.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/3e70ad35f576b45ffea6067326d8f858/transformed/firebase-storage-23.0.0/AndroidManifest.xml:35:17-82
+106            <meta-data
+106-->[com.google.firebase:firebase-common:23.0.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/6bc60566c5ddf8f2fcc9a07aff0c2f3a/transformed/firebase-common-23.0.0/AndroidManifest.xml:35:13-37:85
+107                android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar"
+107-->[com.google.firebase:firebase-common:23.0.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/6bc60566c5ddf8f2fcc9a07aff0c2f3a/transformed/firebase-common-23.0.0/AndroidManifest.xml:36:17-109
+108                android:value="com.google.firebase.components.ComponentRegistrar" />
+108-->[com.google.firebase:firebase-common:23.0.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/6bc60566c5ddf8f2fcc9a07aff0c2f3a/transformed/firebase-common-23.0.0/AndroidManifest.xml:37:17-82
+109            <meta-data
+109-->[com.google.firebase:firebase-appcheck:20.1.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/b76acfc2ec96c2466fb6f160f9d70334/transformed/firebase-appcheck-20.1.0/AndroidManifest.xml:25:13-27:85
+110                android:name="com.google.firebase.components:com.google.firebase.appcheck.FirebaseAppCheckKtxRegistrar"
+110-->[com.google.firebase:firebase-appcheck:20.1.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/b76acfc2ec96c2466fb6f160f9d70334/transformed/firebase-appcheck-20.1.0/AndroidManifest.xml:26:17-120
+111                android:value="com.google.firebase.components.ComponentRegistrar" />
+111-->[com.google.firebase:firebase-appcheck:20.1.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/b76acfc2ec96c2466fb6f160f9d70334/transformed/firebase-appcheck-20.1.0/AndroidManifest.xml:27:17-82
+112            <meta-data
+112-->[com.google.firebase:firebase-appcheck:20.1.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/b76acfc2ec96c2466fb6f160f9d70334/transformed/firebase-appcheck-20.1.0/AndroidManifest.xml:28:13-30:85
+113                android:name="com.google.firebase.components:com.google.firebase.appcheck.FirebaseAppCheckRegistrar"
+113-->[com.google.firebase:firebase-appcheck:20.1.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/b76acfc2ec96c2466fb6f160f9d70334/transformed/firebase-appcheck-20.1.0/AndroidManifest.xml:29:17-117
+114                android:value="com.google.firebase.components.ComponentRegistrar" />
+114-->[com.google.firebase:firebase-appcheck:20.1.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/b76acfc2ec96c2466fb6f160f9d70334/transformed/firebase-appcheck-20.1.0/AndroidManifest.xml:30:17-82
+115        </service>
+116
+117        <provider
+117-->[:image_picker_android] /Users/sendysopian/Projects/rukun_kita/build/image_picker_android/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:9:9-17:20
+118            android:name="io.flutter.plugins.imagepicker.ImagePickerFileProvider"
+118-->[:image_picker_android] /Users/sendysopian/Projects/rukun_kita/build/image_picker_android/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:10:13-82
+119            android:authorities="id.rukunkita.rukun_kita.flutter.image_provider"
+119-->[:image_picker_android] /Users/sendysopian/Projects/rukun_kita/build/image_picker_android/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:11:13-74
+120            android:exported="false"
+120-->[:image_picker_android] /Users/sendysopian/Projects/rukun_kita/build/image_picker_android/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:12:13-37
+121            android:grantUriPermissions="true" >
+121-->[:image_picker_android] /Users/sendysopian/Projects/rukun_kita/build/image_picker_android/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:13:13-47
+122            <meta-data
+122-->[:image_picker_android] /Users/sendysopian/Projects/rukun_kita/build/image_picker_android/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:14:13-16:75
+123                android:name="android.support.FILE_PROVIDER_PATHS"
+123-->[:image_picker_android] /Users/sendysopian/Projects/rukun_kita/build/image_picker_android/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:15:17-67
+124                android:resource="@xml/flutter_image_picker_file_paths" />
+124-->[:image_picker_android] /Users/sendysopian/Projects/rukun_kita/build/image_picker_android/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:16:17-72
+125        </provider> <!-- Trigger Google Play services to install the backported photo picker module. -->
+126        <service
+126-->[:image_picker_android] /Users/sendysopian/Projects/rukun_kita/build/image_picker_android/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:19:9-31:19
+127            android:name="com.google.android.gms.metadata.ModuleDependencies"
+127-->[:image_picker_android] /Users/sendysopian/Projects/rukun_kita/build/image_picker_android/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:20:13-78
+128            android:enabled="false"
+128-->[:image_picker_android] /Users/sendysopian/Projects/rukun_kita/build/image_picker_android/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:21:13-36
+129            android:exported="false" >
+129-->[:image_picker_android] /Users/sendysopian/Projects/rukun_kita/build/image_picker_android/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:22:13-37
+130            <intent-filter>
+130-->[:image_picker_android] /Users/sendysopian/Projects/rukun_kita/build/image_picker_android/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:24:13-26:29
+131                <action android:name="com.google.android.gms.metadata.MODULE_DEPENDENCIES" />
+131-->[:image_picker_android] /Users/sendysopian/Projects/rukun_kita/build/image_picker_android/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:25:17-94
+131-->[:image_picker_android] /Users/sendysopian/Projects/rukun_kita/build/image_picker_android/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:25:25-91
+132            </intent-filter>
+133
+134            <meta-data
+134-->[:image_picker_android] /Users/sendysopian/Projects/rukun_kita/build/image_picker_android/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:28:13-30:36
+135                android:name="photopicker_activity:0:required"
+135-->[:image_picker_android] /Users/sendysopian/Projects/rukun_kita/build/image_picker_android/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:29:17-63
+136                android:value="" />
+136-->[:image_picker_android] /Users/sendysopian/Projects/rukun_kita/build/image_picker_android/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:30:17-33
+137        </service>
+138
+139        <uses-library
+139-->[androidx.window:window:1.2.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/fb75357c484730a658299414e7a117ba/transformed/window-1.2.0/AndroidManifest.xml:23:9-25:40
+140            android:name="androidx.window.extensions"
+140-->[androidx.window:window:1.2.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/fb75357c484730a658299414e7a117ba/transformed/window-1.2.0/AndroidManifest.xml:24:13-54
+141            android:required="false" />
+141-->[androidx.window:window:1.2.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/fb75357c484730a658299414e7a117ba/transformed/window-1.2.0/AndroidManifest.xml:25:13-37
+142        <uses-library
+142-->[androidx.window:window:1.2.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/fb75357c484730a658299414e7a117ba/transformed/window-1.2.0/AndroidManifest.xml:26:9-28:40
+143            android:name="androidx.window.sidecar"
+143-->[androidx.window:window:1.2.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/fb75357c484730a658299414e7a117ba/transformed/window-1.2.0/AndroidManifest.xml:27:13-51
+144            android:required="false" />
+144-->[androidx.window:window:1.2.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/fb75357c484730a658299414e7a117ba/transformed/window-1.2.0/AndroidManifest.xml:28:13-37
+145
+146        <activity
+146-->[com.google.firebase:firebase-auth:25.0.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/87912a6404cee33c5ccded2498b9061c/transformed/firebase-auth-25.0.0/AndroidManifest.xml:26:9-43:20
+147            android:name="com.google.firebase.auth.internal.GenericIdpActivity"
+147-->[com.google.firebase:firebase-auth:25.0.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/87912a6404cee33c5ccded2498b9061c/transformed/firebase-auth-25.0.0/AndroidManifest.xml:27:13-80
+148            android:excludeFromRecents="true"
+148-->[com.google.firebase:firebase-auth:25.0.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/87912a6404cee33c5ccded2498b9061c/transformed/firebase-auth-25.0.0/AndroidManifest.xml:28:13-46
+149            android:exported="true"
+149-->[com.google.firebase:firebase-auth:25.0.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/87912a6404cee33c5ccded2498b9061c/transformed/firebase-auth-25.0.0/AndroidManifest.xml:29:13-36
+150            android:launchMode="singleTask"
+150-->[com.google.firebase:firebase-auth:25.0.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/87912a6404cee33c5ccded2498b9061c/transformed/firebase-auth-25.0.0/AndroidManifest.xml:30:13-44
+151            android:theme="@android:style/Theme.Translucent.NoTitleBar" >
+151-->[com.google.firebase:firebase-auth:25.0.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/87912a6404cee33c5ccded2498b9061c/transformed/firebase-auth-25.0.0/AndroidManifest.xml:31:13-72
+152            <intent-filter>
+152-->[com.google.firebase:firebase-auth:25.0.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/87912a6404cee33c5ccded2498b9061c/transformed/firebase-auth-25.0.0/AndroidManifest.xml:32:13-42:29
+153                <action android:name="android.intent.action.VIEW" />
+153-->[com.google.firebase:firebase-auth:25.0.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/87912a6404cee33c5ccded2498b9061c/transformed/firebase-auth-25.0.0/AndroidManifest.xml:33:17-69
+153-->[com.google.firebase:firebase-auth:25.0.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/87912a6404cee33c5ccded2498b9061c/transformed/firebase-auth-25.0.0/AndroidManifest.xml:33:25-66
+154
+155                <category android:name="android.intent.category.DEFAULT" />
+155-->[com.google.firebase:firebase-auth:25.0.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/87912a6404cee33c5ccded2498b9061c/transformed/firebase-auth-25.0.0/AndroidManifest.xml:35:17-76
+155-->[com.google.firebase:firebase-auth:25.0.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/87912a6404cee33c5ccded2498b9061c/transformed/firebase-auth-25.0.0/AndroidManifest.xml:35:27-73
+156                <category android:name="android.intent.category.BROWSABLE" />
+156-->[com.google.firebase:firebase-auth:25.0.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/87912a6404cee33c5ccded2498b9061c/transformed/firebase-auth-25.0.0/AndroidManifest.xml:36:17-78
+156-->[com.google.firebase:firebase-auth:25.0.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/87912a6404cee33c5ccded2498b9061c/transformed/firebase-auth-25.0.0/AndroidManifest.xml:36:27-75
+157
+158                <data
+158-->/Users/sendysopian/Projects/rukun_kita/android/app/src/main/AndroidManifest.xml:42:13-50
+159                    android:host="firebase.auth"
+160                    android:path="/"
+161                    android:scheme="genericidp" />
+162            </intent-filter>
+163        </activity>
+164        <activity
+164-->[com.google.firebase:firebase-auth:25.0.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/87912a6404cee33c5ccded2498b9061c/transformed/firebase-auth-25.0.0/AndroidManifest.xml:44:9-61:20
+165            android:name="com.google.firebase.auth.internal.RecaptchaActivity"
+165-->[com.google.firebase:firebase-auth:25.0.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/87912a6404cee33c5ccded2498b9061c/transformed/firebase-auth-25.0.0/AndroidManifest.xml:45:13-79
+166            android:excludeFromRecents="true"
+166-->[com.google.firebase:firebase-auth:25.0.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/87912a6404cee33c5ccded2498b9061c/transformed/firebase-auth-25.0.0/AndroidManifest.xml:46:13-46
+167            android:exported="true"
+167-->[com.google.firebase:firebase-auth:25.0.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/87912a6404cee33c5ccded2498b9061c/transformed/firebase-auth-25.0.0/AndroidManifest.xml:47:13-36
+168            android:launchMode="singleTask"
+168-->[com.google.firebase:firebase-auth:25.0.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/87912a6404cee33c5ccded2498b9061c/transformed/firebase-auth-25.0.0/AndroidManifest.xml:48:13-44
+169            android:theme="@android:style/Theme.Translucent.NoTitleBar" >
+169-->[com.google.firebase:firebase-auth:25.0.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/87912a6404cee33c5ccded2498b9061c/transformed/firebase-auth-25.0.0/AndroidManifest.xml:49:13-72
+170            <intent-filter>
+170-->[com.google.firebase:firebase-auth:25.0.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/87912a6404cee33c5ccded2498b9061c/transformed/firebase-auth-25.0.0/AndroidManifest.xml:50:13-60:29
+171                <action android:name="android.intent.action.VIEW" />
+171-->[com.google.firebase:firebase-auth:25.0.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/87912a6404cee33c5ccded2498b9061c/transformed/firebase-auth-25.0.0/AndroidManifest.xml:33:17-69
+171-->[com.google.firebase:firebase-auth:25.0.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/87912a6404cee33c5ccded2498b9061c/transformed/firebase-auth-25.0.0/AndroidManifest.xml:33:25-66
+172
+173                <category android:name="android.intent.category.DEFAULT" />
+173-->[com.google.firebase:firebase-auth:25.0.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/87912a6404cee33c5ccded2498b9061c/transformed/firebase-auth-25.0.0/AndroidManifest.xml:35:17-76
+173-->[com.google.firebase:firebase-auth:25.0.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/87912a6404cee33c5ccded2498b9061c/transformed/firebase-auth-25.0.0/AndroidManifest.xml:35:27-73
+174                <category android:name="android.intent.category.BROWSABLE" />
+174-->[com.google.firebase:firebase-auth:25.0.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/87912a6404cee33c5ccded2498b9061c/transformed/firebase-auth-25.0.0/AndroidManifest.xml:36:17-78
+174-->[com.google.firebase:firebase-auth:25.0.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/87912a6404cee33c5ccded2498b9061c/transformed/firebase-auth-25.0.0/AndroidManifest.xml:36:27-75
+175
+176                <data
+176-->/Users/sendysopian/Projects/rukun_kita/android/app/src/main/AndroidManifest.xml:42:13-50
+177                    android:host="firebase.auth"
+178                    android:path="/"
+179                    android:scheme="recaptcha" />
+180            </intent-filter>
+181        </activity>
+182
+183        <provider
+183-->[com.google.firebase:firebase-common:23.0.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/6bc60566c5ddf8f2fcc9a07aff0c2f3a/transformed/firebase-common-23.0.0/AndroidManifest.xml:23:9-28:39
+184            android:name="com.google.firebase.provider.FirebaseInitProvider"
+184-->[com.google.firebase:firebase-common:23.0.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/6bc60566c5ddf8f2fcc9a07aff0c2f3a/transformed/firebase-common-23.0.0/AndroidManifest.xml:24:13-77
+185            android:authorities="id.rukunkita.rukun_kita.firebaseinitprovider"
+185-->[com.google.firebase:firebase-common:23.0.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/6bc60566c5ddf8f2fcc9a07aff0c2f3a/transformed/firebase-common-23.0.0/AndroidManifest.xml:25:13-72
+186            android:directBootAware="true"
+186-->[com.google.firebase:firebase-common:23.0.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/6bc60566c5ddf8f2fcc9a07aff0c2f3a/transformed/firebase-common-23.0.0/AndroidManifest.xml:26:13-43
+187            android:exported="false"
+187-->[com.google.firebase:firebase-common:23.0.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/6bc60566c5ddf8f2fcc9a07aff0c2f3a/transformed/firebase-common-23.0.0/AndroidManifest.xml:27:13-37
+188            android:initOrder="100" />
+188-->[com.google.firebase:firebase-common:23.0.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/6bc60566c5ddf8f2fcc9a07aff0c2f3a/transformed/firebase-common-23.0.0/AndroidManifest.xml:28:13-36
+189
+190        <service
+190-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/sendysopian/.gradle/caches/9.3.1/transforms/187bd54da4ac0518ec8695217db30983/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:24:9-32:19
+191            android:name="androidx.credentials.playservices.CredentialProviderMetadataHolder"
+191-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/sendysopian/.gradle/caches/9.3.1/transforms/187bd54da4ac0518ec8695217db30983/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:25:13-94
+192            android:enabled="true"
+192-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/sendysopian/.gradle/caches/9.3.1/transforms/187bd54da4ac0518ec8695217db30983/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:26:13-35
+193            android:exported="false" >
+193-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/sendysopian/.gradle/caches/9.3.1/transforms/187bd54da4ac0518ec8695217db30983/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:27:13-37
+194            <meta-data
+194-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/sendysopian/.gradle/caches/9.3.1/transforms/187bd54da4ac0518ec8695217db30983/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:29:13-31:104
+195                android:name="androidx.credentials.CREDENTIAL_PROVIDER_KEY"
+195-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/sendysopian/.gradle/caches/9.3.1/transforms/187bd54da4ac0518ec8695217db30983/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:30:17-76
+196                android:value="androidx.credentials.playservices.CredentialProviderPlayServicesImpl" />
+196-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/sendysopian/.gradle/caches/9.3.1/transforms/187bd54da4ac0518ec8695217db30983/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:31:17-101
+197        </service>
+198
+199        <activity
+199-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/sendysopian/.gradle/caches/9.3.1/transforms/187bd54da4ac0518ec8695217db30983/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:34:9-41:20
+200            android:name="androidx.credentials.playservices.HiddenActivity"
+200-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/sendysopian/.gradle/caches/9.3.1/transforms/187bd54da4ac0518ec8695217db30983/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:35:13-76
+201            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden"
+201-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/sendysopian/.gradle/caches/9.3.1/transforms/187bd54da4ac0518ec8695217db30983/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:36:13-87
+202            android:enabled="true"
+202-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/sendysopian/.gradle/caches/9.3.1/transforms/187bd54da4ac0518ec8695217db30983/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:37:13-35
+203            android:exported="false"
+203-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/sendysopian/.gradle/caches/9.3.1/transforms/187bd54da4ac0518ec8695217db30983/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:38:13-37
+204            android:fitsSystemWindows="true"
+204-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/sendysopian/.gradle/caches/9.3.1/transforms/187bd54da4ac0518ec8695217db30983/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:39:13-45
+205            android:theme="@style/Theme.Hidden" >
+205-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/sendysopian/.gradle/caches/9.3.1/transforms/187bd54da4ac0518ec8695217db30983/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:40:13-48
+206        </activity>
+207        <activity
+207-->[com.google.android.gms:play-services-auth:20.7.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/e2b7295112a52439bef9493644beeb72/transformed/play-services-auth-20.7.0/AndroidManifest.xml:23:9-27:75
+208            android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity"
+208-->[com.google.android.gms:play-services-auth:20.7.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/e2b7295112a52439bef9493644beeb72/transformed/play-services-auth-20.7.0/AndroidManifest.xml:24:13-93
+209            android:excludeFromRecents="true"
+209-->[com.google.android.gms:play-services-auth:20.7.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/e2b7295112a52439bef9493644beeb72/transformed/play-services-auth-20.7.0/AndroidManifest.xml:25:13-46
+210            android:exported="false"
+210-->[com.google.android.gms:play-services-auth:20.7.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/e2b7295112a52439bef9493644beeb72/transformed/play-services-auth-20.7.0/AndroidManifest.xml:26:13-37
+211            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+211-->[com.google.android.gms:play-services-auth:20.7.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/e2b7295112a52439bef9493644beeb72/transformed/play-services-auth-20.7.0/AndroidManifest.xml:27:13-72
+212        <!--
+213            Service handling Google Sign-In user revocation. For apps that do not integrate with
+214            Google Sign-In, this service will never be started.
+215        -->
+216        <service
+216-->[com.google.android.gms:play-services-auth:20.7.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/e2b7295112a52439bef9493644beeb72/transformed/play-services-auth-20.7.0/AndroidManifest.xml:33:9-37:51
+217            android:name="com.google.android.gms.auth.api.signin.RevocationBoundService"
+217-->[com.google.android.gms:play-services-auth:20.7.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/e2b7295112a52439bef9493644beeb72/transformed/play-services-auth-20.7.0/AndroidManifest.xml:34:13-89
+218            android:exported="true"
+218-->[com.google.android.gms:play-services-auth:20.7.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/e2b7295112a52439bef9493644beeb72/transformed/play-services-auth-20.7.0/AndroidManifest.xml:35:13-36
+219            android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION"
+219-->[com.google.android.gms:play-services-auth:20.7.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/e2b7295112a52439bef9493644beeb72/transformed/play-services-auth-20.7.0/AndroidManifest.xml:36:13-107
+220            android:visibleToInstantApps="true" />
+220-->[com.google.android.gms:play-services-auth:20.7.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/e2b7295112a52439bef9493644beeb72/transformed/play-services-auth-20.7.0/AndroidManifest.xml:37:13-48
+221
+222        <provider
+222-->[androidx.lifecycle:lifecycle-process:2.7.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/e8f600363184e7ba57101a15d995b294/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:24:9-32:20
+223            android:name="androidx.startup.InitializationProvider"
+223-->[androidx.lifecycle:lifecycle-process:2.7.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/e8f600363184e7ba57101a15d995b294/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:25:13-67
+224            android:authorities="id.rukunkita.rukun_kita.androidx-startup"
+224-->[androidx.lifecycle:lifecycle-process:2.7.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/e8f600363184e7ba57101a15d995b294/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:26:13-68
+225            android:exported="false" >
+225-->[androidx.lifecycle:lifecycle-process:2.7.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/e8f600363184e7ba57101a15d995b294/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:27:13-37
+226            <meta-data
+226-->[androidx.lifecycle:lifecycle-process:2.7.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/e8f600363184e7ba57101a15d995b294/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:29:13-31:52
+227                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+227-->[androidx.lifecycle:lifecycle-process:2.7.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/e8f600363184e7ba57101a15d995b294/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:30:17-78
+228                android:value="androidx.startup" />
+228-->[androidx.lifecycle:lifecycle-process:2.7.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/e8f600363184e7ba57101a15d995b294/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:31:17-49
+229            <meta-data
+229-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/f7e7f93447bdb196325dd9e8a010c4ce/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+230                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+230-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/f7e7f93447bdb196325dd9e8a010c4ce/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+231                android:value="androidx.startup" />
+231-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/f7e7f93447bdb196325dd9e8a010c4ce/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+232        </provider>
+233
+234        <activity
+234-->[com.google.android.gms:play-services-base:18.9.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/a6a16eded44069193a3eb14d54e26bcf/transformed/play-services-base-18.9.0/AndroidManifest.xml:20:9-22:45
+235            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+235-->[com.google.android.gms:play-services-base:18.9.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/a6a16eded44069193a3eb14d54e26bcf/transformed/play-services-base-18.9.0/AndroidManifest.xml:20:19-85
+236            android:exported="false"
+236-->[com.google.android.gms:play-services-base:18.9.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/a6a16eded44069193a3eb14d54e26bcf/transformed/play-services-base-18.9.0/AndroidManifest.xml:22:19-43
+237            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+237-->[com.google.android.gms:play-services-base:18.9.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/a6a16eded44069193a3eb14d54e26bcf/transformed/play-services-base-18.9.0/AndroidManifest.xml:21:19-78
+238
+239        <meta-data
+239-->[com.google.android.gms:play-services-basement:18.9.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/9cd6ce57b86ccdfd19886965489f4b6b/transformed/play-services-basement-18.9.0/AndroidManifest.xml:21:9-23:69
+240            android:name="com.google.android.gms.version"
+240-->[com.google.android.gms:play-services-basement:18.9.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/9cd6ce57b86ccdfd19886965489f4b6b/transformed/play-services-basement-18.9.0/AndroidManifest.xml:22:13-58
+241            android:value="@integer/google_play_services_version" />
+241-->[com.google.android.gms:play-services-basement:18.9.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/9cd6ce57b86ccdfd19886965489f4b6b/transformed/play-services-basement-18.9.0/AndroidManifest.xml:23:13-66
+242
+243        <receiver
+243-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/f7e7f93447bdb196325dd9e8a010c4ce/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+244            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+244-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/f7e7f93447bdb196325dd9e8a010c4ce/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+245            android:directBootAware="false"
+245-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/f7e7f93447bdb196325dd9e8a010c4ce/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+246            android:enabled="true"
+246-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/f7e7f93447bdb196325dd9e8a010c4ce/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+247            android:exported="true"
+247-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/f7e7f93447bdb196325dd9e8a010c4ce/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+248            android:permission="android.permission.DUMP" >
+248-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/f7e7f93447bdb196325dd9e8a010c4ce/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+249            <intent-filter>
+249-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/f7e7f93447bdb196325dd9e8a010c4ce/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+250                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+250-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/f7e7f93447bdb196325dd9e8a010c4ce/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+250-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/f7e7f93447bdb196325dd9e8a010c4ce/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+251            </intent-filter>
+252            <intent-filter>
+252-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/f7e7f93447bdb196325dd9e8a010c4ce/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+253                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+253-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/f7e7f93447bdb196325dd9e8a010c4ce/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+253-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/f7e7f93447bdb196325dd9e8a010c4ce/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+254            </intent-filter>
+255            <intent-filter>
+255-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/f7e7f93447bdb196325dd9e8a010c4ce/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+256                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+256-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/f7e7f93447bdb196325dd9e8a010c4ce/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+256-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/f7e7f93447bdb196325dd9e8a010c4ce/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+257            </intent-filter>
+258            <intent-filter>
+258-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/f7e7f93447bdb196325dd9e8a010c4ce/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+259                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+259-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/f7e7f93447bdb196325dd9e8a010c4ce/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+259-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/sendysopian/.gradle/caches/9.3.1/transforms/f7e7f93447bdb196325dd9e8a010c4ce/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92
+260            </intent-filter>
+261        </receiver> <!-- The activities will be merged into the manifest of the hosting app. -->
+262        <activity
+262-->[com.google.android.play:core-common:2.0.3] /Users/sendysopian/.gradle/caches/9.3.1/transforms/ff8572712c84d587e0c2f9d1132b82a5/transformed/core-common-2.0.3/AndroidManifest.xml:14:9-18:65
+263            android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity"
+263-->[com.google.android.play:core-common:2.0.3] /Users/sendysopian/.gradle/caches/9.3.1/transforms/ff8572712c84d587e0c2f9d1132b82a5/transformed/core-common-2.0.3/AndroidManifest.xml:15:13-93
+264            android:exported="false"
+264-->[com.google.android.play:core-common:2.0.3] /Users/sendysopian/.gradle/caches/9.3.1/transforms/ff8572712c84d587e0c2f9d1132b82a5/transformed/core-common-2.0.3/AndroidManifest.xml:16:13-37
+265            android:stateNotNeeded="true"
+265-->[com.google.android.play:core-common:2.0.3] /Users/sendysopian/.gradle/caches/9.3.1/transforms/ff8572712c84d587e0c2f9d1132b82a5/transformed/core-common-2.0.3/AndroidManifest.xml:17:13-42
+266            android:theme="@style/Theme.PlayCore.Transparent" />
+266-->[com.google.android.play:core-common:2.0.3] /Users/sendysopian/.gradle/caches/9.3.1/transforms/ff8572712c84d587e0c2f9d1132b82a5/transformed/core-common-2.0.3/AndroidManifest.xml:18:13-62
+267    </application>
+268
+269</manifest>

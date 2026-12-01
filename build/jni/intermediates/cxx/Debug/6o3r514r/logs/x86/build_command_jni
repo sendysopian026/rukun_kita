@@ -1,0 +1,4 @@
+/Users/sendysopian/Library/Android/sdk/cmake/3.22.1/bin/ninja \
+  -C \
+  /Users/sendysopian/.pub-cache/hosted/pub.dev/jni-1.2.1/android/.cxx/Debug/6o3r514r/x86 \
+  jni

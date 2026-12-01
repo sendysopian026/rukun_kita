@@ -1,0 +1,8 @@
+io.flutter.plugins.firebase.core.firebase_core-main-0 /Users/sendysopian/.pub-cache/hosted/pub.dev/firebase_core-5.2.0/android/src/main/res
+io.flutter.plugins.firebase.core.firebase_core-release-1 /Users/sendysopian/.pub-cache/hosted/pub.dev/firebase_core-5.2.0/android/src/release/res
+io.flutter.plugins.firebase.core.firebase_core-pngs-2 /Users/sendysopian/Projects/rukun_kita/build/firebase_core/generated/res/pngs/release
+io.flutter.plugins.firebase.core.firebase_core-updated_navigation_xml-3 /Users/sendysopian/Projects/rukun_kita/build/firebase_core/generated/updated_navigation_xml/release
+io.flutter.plugins.firebase.core.firebase_core-mergeReleaseResources-4 /Users/sendysopian/Projects/rukun_kita/build/firebase_core/intermediates/incremental/release/mergeReleaseResources/merged.dir
+io.flutter.plugins.firebase.core.firebase_core-mergeReleaseResources-5 /Users/sendysopian/Projects/rukun_kita/build/firebase_core/intermediates/incremental/release/mergeReleaseResources/stripped.dir
+io.flutter.plugins.firebase.core.firebase_core-release-6 /Users/sendysopian/Projects/rukun_kita/build/firebase_core/intermediates/merged_res/release/mergeReleaseResources
+io.flutter.plugins.firebase.core.firebase_core-release-7 /Users/sendysopian/Projects/rukun_kita/build/firebase_core/intermediates/packaged_res/release/packageReleaseResources
